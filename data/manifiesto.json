@@ -1,0 +1,15 @@
+{
+  "corpus": "FLORES-200, partición dev, inglés (eng_Latn) y español (spa_Latn)",
+  "licencia": "CC BY-SA 4.0",
+  "referencia": "https://github.com/facebookresearch/flores",
+  "archivos_fuente_sha256": {
+    "README": "a1b7eb3a097fd332fd541b563d9311c609f07f18b03ac7c0ca48e3cc9b6b937b",
+    "eng_Latn.dev": "51a25f527fd81f428b6933d85a2f5e5544af92aa82042c7fbf0c4120327fba0a",
+    "metadata_dev.tsv": "26e7b00913809be16aa2590e5e252f0a54832eef2de96b3948876878995ec771",
+    "spa_Latn.dev": "9a99ddc459542da2d980b21cc049e799172545938cb02a5e7c92ebd8234b2121"
+  },
+  "pares": 280,
+  "textos": 560,
+  "continuidad_con_avance_1": true,
+  "textos_sha256": "27fbc95257e221db9894aead473ab6c96b9db526067f5650f1e7f11e89a3908a"
+}

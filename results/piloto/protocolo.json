@@ -1,0 +1,137 @@
+{
+  "experimento": "avance02-kernel-idioma-v1",
+  "datos": {
+    "semilla_muestra": 20260930,
+    "palabras_min": 5,
+    "palabras_max": 40,
+    "pares": 280,
+    "largos_ventana": [
+      40,
+      20,
+      10
+    ],
+    "fraccion_minima_ventana": 0.75
+  },
+  "particiones": {
+    "semillas": [
+      11,
+      22,
+      33,
+      44,
+      55,
+      66,
+      77,
+      88,
+      99,
+      110
+    ],
+    "pares_entrenamiento": 90,
+    "pares_validacion": 50,
+    "pares_prueba": 140
+  },
+  "escenarios": {
+    "base": {
+      "ventana": null,
+      "pares_entrenamiento": 90
+    },
+    "textos_cortos": {
+      "ventana": "corta",
+      "pares_entrenamiento": 90
+    },
+    "pocos_datos": {
+      "ventana": null,
+      "pares_entrenamiento": 10
+    },
+    "combinado": {
+      "ventana": "corta",
+      "pares_entrenamiento": 10
+    }
+  },
+  "ventana_corta": null,
+  "regla_ventana_corta": "mayor k con F1 macro medio de validacion del SVM RBF (4 variables, 90 pares) bajo 0.95; si ninguno, 10",
+  "representacion": {
+    "ngramas": [
+      2,
+      4
+    ],
+    "semilla_svd": 42,
+    "rango_angulos": [
+      0.0,
+      3.141592653589793
+    ]
+  },
+  "feature_maps": {
+    "B": {
+      "familia": "ZZ",
+      "qubits": 4,
+      "repeticiones": 1,
+      "entrelazamiento": "linear"
+    },
+    "Z": {
+      "familia": "Z",
+      "qubits": 4,
+      "repeticiones": 1,
+      "entrelazamiento": null
+    },
+    "R2": {
+      "familia": "ZZ",
+      "qubits": 4,
+      "repeticiones": 2,
+      "entrelazamiento": "linear"
+    },
+    "Q8": {
+      "familia": "ZZ",
+      "qubits": 8,
+      "repeticiones": 1,
+      "entrelazamiento": "linear"
+    }
+  },
+  "hiperparametros": {
+    "C": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "alfa": [
+      0.125,
+      0.25,
+      0.5,
+      1.0,
+      2.0
+    ],
+    "factor_gamma": [
+      0.0625,
+      0.25,
+      1.0,
+      4.0,
+      16.0
+    ],
+    "metrica_seleccion": "F1 macro en validacion",
+    "desempate": "menor C y luego kernel mas suave (menor alfa o gamma)"
+  },
+  "muestreo": {
+    "configuracion": "B",
+    "escenarios": [
+      "base",
+      "combinado"
+    ],
+    "shots": [
+      256,
+      1024,
+      4096
+    ],
+    "semilla": 2026
+  },
+  "ruido": {
+    "configuracion": "B",
+    "escenario": "base",
+    "semillas_particion": [
+      11,
+      22,
+      33
+    ],
+    "backend": "FakeTorino",
+    "shots": 1024,
+    "semilla": 2026
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "pares": 300,
+  "shots": 1024,
+  "alfa": 0.5,
+  "error_absoluto_medio": 0.010110908788315227,
+  "error_esperado_binomial": 0.010246030824283932,
+  "z_media": -0.058615972651047094,
+  "z_desviacion": 0.9816619470916297,
+  "fraccion_bajo_2_sigma": 0.9633333333333334
+}
